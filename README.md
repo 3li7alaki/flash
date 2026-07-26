@@ -11,7 +11,11 @@
 
 > Plain text flashcards. Smart scheduling. AI-powered generation. All from your terminal.
 
-**flash** is a CLI-first flashcard tool that uses spaced repetition (FSRS-5) to schedule reviews and AI agents to generate cards from anything — topics, articles, code, docs, URLs. It stores everything in a human-readable `.fc` format that's git-friendly and yours to keep.
+[![License: MIT](https://img.shields.io/badge/license-MIT-black)](LICENSE)
+[![Site](https://img.shields.io/badge/site-flash.area--51.cloud-b45309)](https://flash.area-51.cloud)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=kofi&logoColor=white)](https://ko-fi.com/3li7alaki)
+
+**flash** is a CLI-first flashcard tool that uses spaced repetition (FSRS-5) to schedule reviews and AI agents to generate cards from anything: topics, articles, code, docs, URLs. It stores everything in a human-readable `.fc` format that's git-friendly and yours to keep.
 
 ## Install
 
@@ -61,7 +65,7 @@ tags: reliability
 
 **Your data, your files.** Plain text. Diff them, version them, share them via git. Review state lives in separate `.fc.state` files so content stays clean.
 
-**Project-local decks.** Create a `.flashcards/` directory in any project and flash auto-discovers it — like git finds `.git/`. Falls back to `~/flashcards` when no local directory is found.
+**Project-local decks.** Create a `.flashcards/` directory in any project and flash auto-discovers it, the way git finds `.git/`. Falls back to `~/flashcards` when no local directory is found.
 
 ## AI Features
 
@@ -79,18 +83,18 @@ flash challenge [--save]                   # Harder variants of mastered cards
 flash summarize <deck>                     # Cheat sheet from a deck
 ```
 
-AI grading during review evaluates semantic similarity — "the value moves" matches "ownership transfers."
+AI grading during review evaluates semantic similarity, so "the value moves" matches "ownership transfers."
 
 ## Claude Code Integration
 
 Install includes a Claude Code plugin. Same agents, conversational interface.
 
 ```
-/flash review [deck]     — Review session inside Claude Code
-/flash gen "topic"       — Generate cards from conversation context
-/flash weak              — Weak cards with AI explanations
-/flash quiz              — Quick quiz
-/flash stats             — Learning dashboard
+/flash review [deck]     Review session inside Claude Code
+/flash gen "topic"       Generate cards from conversation context
+/flash weak              Weak cards with AI explanations
+/flash quiz              Quick quiz
+/flash stats             Learning dashboard
 ```
 
 ## CLI Reference
@@ -122,10 +126,22 @@ flash version
 
 All commands support headless mode via flags for CI and Claude Code.
 
-## Contributing
+## More
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+- [PRODUCT.md](PRODUCT.md) has the full `.fc` spec, parsing rules and config schema.
+- [CONTRIBUTING.md](CONTRIBUTING.md) for commit and PR conventions.
+- [flash.area-51.cloud](https://flash.area-51.cloud) is the overview, with the rest of the lab at [area-51.cloud](https://area-51.cloud).
+
+## Support
+
+flash is free and MIT licensed, and there is no pricing page. If it saved you an
+afternoon, that is worth about the price of a coffee.
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/3li7alaki)
+
+Need something like this built for your own stack? Commissions are open at
+[ko-fi.com/3li7alaki](https://ko-fi.com/3li7alaki).
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
