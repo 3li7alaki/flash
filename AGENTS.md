@@ -1,4 +1,4 @@
-# CLAUDE.md
+# flash
 
 flash is a CLI flashcard tool with FSRS-5 scheduling and AI agents. Bun runtime, TypeScript, `@clack/prompts` for interactive UI.
 
